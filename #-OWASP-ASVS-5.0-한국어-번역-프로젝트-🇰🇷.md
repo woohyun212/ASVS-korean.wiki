@@ -1,4 +1,4 @@
-# OWASP ASVS 5.0 한국어 번역 프로젝트 🇰🇷
+
 
 이 프로젝트는 OWASP(Application Security Verification Standard, ASVS) 5.0.0 버전의 공식 문서를 한국어로 번역하여, 한국어 사용자가 더욱 쉽게 ASVS 기준을 이해하고 활용할 수 있도록 돕기 위해 시작되었습니다.
 
