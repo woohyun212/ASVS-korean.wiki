@@ -15,7 +15,7 @@
 
 - [[기여자 안내|기여자 안내]] 
 - [Draft PR 보기](https://github.com/woohyun212/ASVS-KR/pulls?q=is%3Apr+is%3Adraft)
-- [원문 문서 보기 (OWASP)](https://github.com/OWASP/ASVS/tree/master/5.0/en)
+- [원문 문서 보기 (OWASP)](https://github.com/woohyun212/ASVS-korean/tree/translation/ko/5.0/en)
 <!-- - [[자주 묻는 질문 (FAQ)|FAQ]] -->
 
 ## 🔗 외부 자료
