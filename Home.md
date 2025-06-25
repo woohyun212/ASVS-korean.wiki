@@ -18,7 +18,7 @@ OWASP ASVS는 안전한 소프트웨어 개발을 위한 국제적인 보안 검
 
 1. 이 저장소를 **Fork**하고 `translation/ko` 브랜치로 작업합니다.
 2. 각 문서는 `.md` 단위로 분할되어 있으며, **문서별 담당자 배정 및 진행 현황**은 PR을 통해 확인할 수 있습니다.
-  - 번역해야하는 파일 리스트는 ([`/5.0/ko`](https://github.com/woohyun212/ASVS-korean/tree/translation/ko/5.0/ko))
+  - 번역해야하는 파일 리스트는 ([`/5.0/ko`](https://github.com/woohyun212/ASVS-korean/tree/translation/ko/5.0/ko))에 위치하고 있습니다.
 3. 번역자는 [번역 가이드라인](./번역-가이드라인)과 [용어집](./용어집) 문서를 반드시 숙지한 후 참여해 주세요.
 4. 번역 완료 후 PR을 생성하고, 리뷰어의 피드백을 반영하여 병합합니다.
 
