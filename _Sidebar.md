@@ -22,4 +22,5 @@
 
 - [OWASP ASVS 공식 페이지](https://owasp.org/www-project-application-security-verification-standard/)
 - [RFC 2119 요구사항 강도 정의](https://datatracker.ietf.org/doc/html/rfc2119)
+- [TTA정보통신용어사전](https://terms.tta.or.kr/main.do)
 - [맞춤법 검사기 (부산대)](https://speller.cs.pusan.ac.kr/)
